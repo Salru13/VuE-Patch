@@ -1,5 +1,8 @@
 # VuE Patch
 
+[![downloads](https://img.shields.io/github/downloads/Salru13/VuE-Patch/total?label=downloads)](https://github.com/Salru13/VuE-Patch/releases)
+[![visits](https://hits.sh/github.com/Salru13/VuE-Patch.svg?label=visits)](https://hits.sh/github.com/Salru13/VuE-Patch/)
+
 **Offline PlayStation Vue patch with SelfHeal and a local ReLapse AIO browser route.** Maintained by **XxXJoker13XxX**. The patch is designed to start without an internet service or a separate save-file payload. Installation needs FTP access once; the runtime and recovery files then live in `download0.dat`.
 
 ## What it includes
